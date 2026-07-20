@@ -19,9 +19,6 @@ pnpm dev
 - Node.js 16+
 - pnpm (рекомендуется)
 
-Если нужно — могу дописать более подробный README с описанием структуры проекта и использованных компонентов.
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
 ## Getting Started
 
 First, run the development server:
